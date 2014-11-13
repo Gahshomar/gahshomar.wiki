@@ -1,4 +1,4 @@
 Welcome to the Persian Calendar wiki!
 
-Right now for KDE support please see here:
-http://forum.ubuntu.ir/index.php/topic,89277.msg772867.html#msg772867
+For KDE support please see here:
+You need the *libappindicator3-1* package.
