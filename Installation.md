@@ -8,9 +8,10 @@ Although packages are preferred when installing a new application but the author
 You need the [jcal](http://www.nongnu.org/jcal/) (libjalali-dev in ubuntu) in order to build this program. If you have installed `jcal` in somewhere else than `/usr` you will need to change `/usr/lib/libjalali.la` in `gahshomar/src/c/Makefile.am` accordingly.
 
 Other dependencies are (you probably already have them):
-[Libpeas](https://wiki.gnome.org/Projects/Libpeas)
-[PyGObject](https://wiki.gnome.org/Projects/PyGObject)
-[GTK+](https://wiki.gnome.org/Projects/GTK%2B)
+[Libpeas](https://wiki.gnome.org/Projects/Libpeas),
+[PyGObject](https://wiki.gnome.org/Projects/PyGObject),
+[GTK+](https://wiki.gnome.org/Projects/GTK%2B), and
+[Python 3](https://www.python.org/downloads/)
 
 Once you have the dependencies installed, download the source code from github or download the latest release from the [releases page](https://github.com/Gahshomar/gahshomar/releases) and type:
 
