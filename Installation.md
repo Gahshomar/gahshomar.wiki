@@ -1,8 +1,6 @@
-You need the [jcal](http://www.nongnu.org/jcal/) (libjalali-dev in ubuntu) in order to make this program. If you have installed `jcal` in somewhere else than `/usr` you will need to change `/usr/lib/libjalali.la` in `gahshomar/src/c/Makefile.am` accordingly.
+You need the [jcal](http://www.nongnu.org/jcal/) (libjalali-dev in ubuntu) in order to build this program. If you have installed `jcal` in somewhere else than `/usr` you will need to change `/usr/lib/libjalali.la` in `gahshomar/src/c/Makefile.am` accordingly.
 
-Once you have jcal installed, you have two options:
-
-either download the source code from github or download the latest release from the releases page and type:
+Once you have jcal installed, download the source code from github or download the latest release from the [releases page](https://github.com/Gahshomar/gahshomar/releases) and type:
 
     ./autogen.sh --prefix=/usr
     make
