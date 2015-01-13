@@ -2,15 +2,9 @@ You need the [jcal](http://www.nongnu.org/jcal/) (libjalali-dev in ubuntu) in or
 
 Once you have jcal installed, you have two options:
 
-either download the source code from github and type:
+either download the source code from github or download the latest release from the releases page and type:
 
     ./autogen.sh --prefix=/usr
-    make
-    sudo make install
-
-or download the latest release from the releases page and do:
-
-    ./configure --prefix=/usr
     make
     sudo make install
 
