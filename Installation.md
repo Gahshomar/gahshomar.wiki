@@ -20,4 +20,4 @@ Once you have the dependencies installed, download the source code from github o
     sudo make install
 
 # Arch Linux
-If you are using Arch Linux, you can install `gahshonar` using the aur [package](https://aur.archlinux.org/packages/gahshomar/).
+If you are using Arch Linux, you can install `Gahshonar` using the aur [package](https://aur.archlinux.org/packages/gahshomar/).
