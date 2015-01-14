@@ -1,0 +1,1 @@
+[Note](https://github.com/Gahshomar/gahshomar/wiki/Installation#note)
