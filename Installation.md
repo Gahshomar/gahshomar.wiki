@@ -22,5 +22,9 @@ Once you have the dependencies installed, download the source code from github o
 # Arch Linux
 If you are using Arch Linux, you can install `Gahshonar` using the aur [package](https://aur.archlinux.org/packages/gahshomar/).
 
-# Ubuntu
-Check the [releases page](https://github.com/Gahshomar/gahshomar/releases) for binary packages.
+# Ubuntu (14.04 and above)
+Please use the ppa available at: [launchpad](https://launchpad.net/~183-amir/+archive/ubuntu/gahshomar)
+    sudo apt-add-repository ppa:183-amir/gahshomar
+    sudo apt-get update
+    sudo apt-get install gahshomar
+
