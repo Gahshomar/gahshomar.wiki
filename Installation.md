@@ -24,6 +24,7 @@ If you are using Arch Linux, you can install `Gahshonar` using the aur [package]
 
 # Ubuntu (14.04 and above)
 Please use the ppa available at: [launchpad](https://launchpad.net/~183-amir/+archive/ubuntu/gahshomar)
+
     sudo apt-add-repository ppa:183-amir/gahshomar
     sudo apt-get update
     sudo apt-get install gahshomar
