@@ -9,3 +9,5 @@ https://desktopsummit.org/program/sessions/defining-common-standards-calendar-sy
 
 http://permalink.gmane.org/gmane.comp.lib.qt.general/43264
 https://projects.kde.org/projects/kde/kdelibs/repository/revisions/master/entry/kdecore/date/kcalendarsystemjalali.cpp
+
+https://community.kde.org/KDE_Core/KCalendarSystem
