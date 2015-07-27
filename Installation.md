@@ -16,6 +16,8 @@ Other dependencies are (you probably already have them):
 Once you have the dependencies installed, download the source code from github or download the latest release from the [releases page](https://github.com/Gahshomar/gahshomar/releases) and type:
 
     ./autogen.sh --prefix=/usr
+    # or if you do not have the autogen.sh file.
+    ./configure --prefix=/usr
     make
     sudo make install
 
