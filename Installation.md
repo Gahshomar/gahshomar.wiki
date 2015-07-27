@@ -29,3 +29,5 @@ Please use the ppa available at: [launchpad](https://launchpad.net/~183-amir/+ar
     sudo apt-get update
     sudo apt-get install gahshomar
 
+# RPM-based distros
+Check out the releases page and see if there are some `.rpm` files attached.
