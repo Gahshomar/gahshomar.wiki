@@ -21,6 +21,10 @@ Once you have the dependencies installed, download the source code from github o
     make
     sudo make install
 
+Also if you keep source folder, you can uninstall the program later using:
+
+    sudo make uninstall
+
 # Arch Linux
 If you are using Arch Linux, you can install `Gahshonar` using the aur [package](https://aur.archlinux.org/packages/gahshomar/).
 
