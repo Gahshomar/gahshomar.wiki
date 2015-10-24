@@ -4,7 +4,7 @@ The installation has been moved to the wiki since it can be different in every o
 # Pre-built Packages
 Thanks to OpenSUSE build service, Gahshomar is available for most Linux distributions and it is available here:
 [https://software.opensuse.org/download.html?project=home:183amir&package=gahshomar](https://software.opensuse.org/download.html?project=home:183amir&package=gahshomar)
-You can either add the repository in your machine or download the binary package.
+You can either add the repository in your machine for automatic future updates or just download the binary package.
 
 # Manual Installation
 You need the [jcal](http://www.nongnu.org/jcal/) (libjalali-dev in ubuntu) library in order to build this program.
