@@ -3,7 +3,7 @@
   * [Flatpak (for all Linux distributions) (recommended)](#flatpak)
   * [OpenSUSE build service (deprecated)](#opensuse-build-service)
   * [Arch Linux](#arch-linux)
-* [Manual Installation](manual-installation)
+* [Manual Installation](#manual-installation)
 
 # Packages
 
