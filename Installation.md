@@ -11,9 +11,17 @@
 You can easily install Gahshomar using Flatpak on any modern Linux distribution.
 
 * Install [Flatpak](http://flatpak.org/getting.html).
-* Add the Gnome repository: `flatpak remote-add --if-not-exists --from gnome https://sdk.gnome.org/gnome.flatpakrepo`
+* Add the Gnome repository: 
+
+  ```
+flatpak remote-add --if-not-exists --from gnome https://sdk.gnome.org/gnome.flatpakrepo
+```
 * Download the latest `.flatpak` file from the [release page](https://github.com/Gahshomar/gahshomar/releases).
-* Install the downloaded `.flatpak` file: `flatpak install -y gahshomar-version.flatpak`.
+* Install the downloaded `.flatpak` file:
+
+  ```
+flatpak install -y gahshomar-version.flatpak
+```
   * You may need to log out and log in again to see Gahshomar in your installed apps.
 * Optionally:
   * If you use Unity (Ubuntu) or KDE or XFCE, You can enable an appindicator or a tray icon from Gahshomar's Preferences page.
