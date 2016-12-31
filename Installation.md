@@ -16,10 +16,17 @@ You can easily install Gahshomar using Flatpak on any modern Linux distribution.
 * Install the downloaded `.flatpak` file: `flatpak install -y gahshomar-version.flatpak`.
   * You may need to log out and log in again to see Gahshomar in your installed apps.
 * Optionally:
-  * Install [Gahshomar's Gnome Shell extension](https://extensions.gnome.org/extension/1157/gahshomar/) if you use Gnome Shell.
-  * If you don't use Gnome Shell, You can enable an appindicator or a tray icon from Gahshomar's Preferences page.
+  * If you use Unity (Ubuntu) or KDE or XFCE, You can enable an appindicator or a tray icon from Gahshomar's Preferences page.
+  * If you use Gnome, Install [Gahshomar's Gnome Shell extension](https://extensions.gnome.org/extension/1157/gahshomar/). If the link is broken, follow these steps:
 
-To update your flatpak installation:
+    ```sh
+$ wget -O gahshomar-shell-extension-4.4.1.zip "https://github.com/Gahshomar/gahshomar/releases/download/v4.4.1/gahshomar-shell-extension-4.4.1.zip"
+$ mkdir -p "$HOME/.local/share/gnome-shell/extensions/gahshomar@org.gahshomar.Gahshomar"
+$ unzip -o gahshomar-shell-extension-4.4.1.zip -d "$HOME/.local/share/gnome-shell/extensions/gahshomar@org.gahshomar.Gahshomar"
+```
+
+
+### To update your flatpak installation:
 ```
 flatpak uninstall org.gahshomar.Gahshomar
 flatpak install gahshomar-new-version.flatpak
@@ -31,7 +38,7 @@ Thanks to OpenSUSE build service, Gahshomar is available for most Linux distribu
 You can either add the repository in your machine for automatic future updates or just download the binary package.
 
 ## Arch Linux
-Gahshomar is also available in [AUR](https://aur.archlinux.org/packages/gahshomar/).
+Gahshomar is also available in the [AUR](https://aur.archlinux.org/packages/gahshomar/).
 
 # Manual Installation
 You need the [jcal](http://www.nongnu.org/jcal/) (libjalali-dev in ubuntu) library in order to build this program.
@@ -50,6 +57,6 @@ Once you have the dependencies installed, download the source code from github o
     make
     sudo make install
 
-Also if you keep source folder, you can uninstall the program later using:
+Also if you keep the source folder, you can uninstall the program later using:
 
     sudo make uninstall
