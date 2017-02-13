@@ -25,13 +25,7 @@ flatpak install -y gahshomar-version.flatpak
   * You may need to log out and log in again to see Gahshomar in your installed apps.
 * Optionally:
   * If you use Unity (Ubuntu) or KDE or XFCE, You can enable an appindicator or a tray icon from Gahshomar's Preferences page.
-  * If you use Gnome, Install [Gahshomar's Gnome Shell extension](https://extensions.gnome.org/extension/1157/gahshomar/). If the link is broken, follow these steps:
-
-    ```sh
-$ wget -O gahshomar-shell-extension-4.4.1.zip "https://github.com/Gahshomar/gahshomar/releases/download/v4.4.1/gahshomar-shell-extension-4.4.1.zip"
-$ mkdir -p "$HOME/.local/share/gnome-shell/extensions/gahshomar@org.gahshomar.Gahshomar"
-$ unzip -o gahshomar-shell-extension-4.4.1.zip -d "$HOME/.local/share/gnome-shell/extensions/gahshomar@org.gahshomar.Gahshomar"
-```
+  * If you use Gnome, Install [Gahshomar's Gnome Shell extension](https://extensions.gnome.org/extension/1157/gahshomar/).
 
 
 ### To update your flatpak installation:
