@@ -13,30 +13,34 @@ You can easily install Gahshomar using Flatpak on any modern Linux distribution.
 * Install [Flatpak](http://flatpak.org/getting.html).
 * Add the Gnome repository: 
 
-  ```
-flatpak remote-add --if-not-exists --from gnome https://sdk.gnome.org/gnome.flatpakrepo
-```
+    ```
+    flatpak remote-add --if-not-exists --from gnome https://sdk.gnome.org/gnome.flatpakrepo
+    ```
+
 * Download the latest `.flatpak` file from the [release page](https://github.com/Gahshomar/gahshomar/releases).
 * Install the downloaded `.flatpak` file:
 
-  ```
-flatpak install -y gahshomar-version.flatpak
-```
-  * You may need to log out and log in again to see Gahshomar in your installed apps.
+    ```
+    flatpak install -y gahshomar-version.flatpak
+    ```
+  
+* You may need to log out and log in again to see Gahshomar in your installed apps.
+
 * Optionally:
   * If you use Unity (Ubuntu) or KDE or XFCE, You can enable an appindicator or a tray icon from Gahshomar's Preferences page.
   * If you use Gnome, Install [Gahshomar's Gnome Shell extension](https://extensions.gnome.org/extension/1157/gahshomar/).
 
 
 ### To update your flatpak installation:
+
 ```
 flatpak uninstall org.gahshomar.Gahshomar
 flatpak install gahshomar-new-version.flatpak
 ```
 
 ## OpenSUSE build service
-Thanks to OpenSUSE build service, Gahshomar is available for most Linux distributions and it is available here:
-[https://software.opensuse.org/download.html?project=home:183amir&package=gahshomar](https://software.opensuse.org/download.html?project=home:183amir&package=gahshomar)
+Thanks to OpenSUSE build service, Gahshomar is available for most Linux distributions and it is available [here](https://software.opensuse.org/download.html?project=home:183amir&package=gahshomar).
+
 You can either add the repository in your machine for automatic future updates or just download the binary package.
 
 ## Arch Linux
