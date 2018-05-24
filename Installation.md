@@ -69,7 +69,7 @@ Also if you keep the source folder, you can uninstall the program later using:
 
 # Installing with apt-get
 ```
-sudo apt-add-repository ppa:183-amir/gahshomar
+sudo sh -c "echo 'deb http://download.opensuse.org/repositories/home:/183amir/xUbuntu_16.04/ /' > /etc/apt/sources.list.d/home:183amir.list"
 sudo apt-get update
 sudo apt-get install gahshomar
 ```
