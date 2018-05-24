@@ -68,6 +68,8 @@ Also if you keep the source folder, you can uninstall the program later using:
     sudo make uninstall
 
 # Installing with apt-get
-```sudo apt-add-repository ppa:183-amir/gahshomar
+```
+sudo apt-add-repository ppa:183-amir/gahshomar
 sudo apt-get update
-sudo apt-get install gahshomar```
+sudo apt-get install gahshomar
+```
